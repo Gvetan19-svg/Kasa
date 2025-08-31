@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.logements {
+  padding: 20px;
+
+  .logements-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 20px;
+    background-color: #F6F6F6;
+    padding: 20px;
+    border-radius: 25px;
+  }
+
+  .logement-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 80px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+    }
+
+    p {
+      position: relative;
+      z-index: 2;
+      padding: 15px;
+      width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      font-family: "Montserrat";
+      font-size: 16px;
+      color: white;
+    }
+  }
+
+  //  Responsive à partir de 370px
+  @media screen and (min-width: 370px) {
+    .logements-grid {
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+
+    .logement-card {
+      height: 250px;
+    }
+  }
+}

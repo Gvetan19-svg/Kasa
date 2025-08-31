@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.appartement-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+    .carrousel{
+        display: flex;
+        justify-content: center;
+    }
+
+   h2 {
+    color: #FF6060;
+    font-family: "montserrat";
+    font-size: 25px;
+    font-weight: 500;
+   }
+
+   p {
+    font-family: "montserrat";
+    size: 18px;
+    font-weight: 500;
+    color: black;
+   }
+
+   .tag-container{
+    display: flex;
+
+    .tag-style{
+        border-radius: 8px;
+        background-color: #FF6060;
+        display: flex;
+        color: white;
+        font-family: "montserrat";
+        justify-content: space-around;
+        margin: 3px;
+        width: auto; 
+        padding: 5px; 
+        height: 25px;
+        size: 14px;
+        font-weight: 600;
+        align-items: center;
+    }
+   }
+  
+  
+}
+.collapcontaine {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px; 
+}
+
+.dropdown {
+    width: 45%;
+    ul {
+        margin: 0;
+        padding: 0;
+    }
+    li {
+        list-style: none;
+        
+    }
+}
+
+
+.maincontaine{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    
+    .sousmain{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .profile{
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .stars{
+            display: flex;
+            justify-content: space-between;
+            font-size: 25px;
+            gap: 20px;
+        }
+    }
+
+   .idinfo{
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+   }
+
+   
+}
+@media screen and (max-width: 740px) {
+    .appartement-container {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .collapcontaine {
+        flex-direction: column;
+    }
+
+    .maincontaine {
+        flex-direction: column;
+    }
+
+    .dropdown {
+        width: 100%;
+    }
+
+    .tag-container {
+        justify-content: stretch;
+    }
+
+    .tag-style {
+        
+        font-size: 12px;
+    }
+
+    .maincontaine{
+        display: flex;
+        margin: 10px;
+        
+        .sousmain{
+        
+            flex-direction: row-reverse;
+            gap: 15px;
+    
+            .profile{
+                display: flex;
+                gap: 15px;
+                align-items: center;
+            }
+    
+            .stars{
+                font-size: auto;
+                gap: 5px;
+            }
+        }
+    
+       .idinfo{
+        border-radius: 50%;
+        width: 80px;
+        height: 80px;
+       }
+     
+    }
+
+}
+
+
+

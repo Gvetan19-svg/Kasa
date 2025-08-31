@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.footer {
+    text-align: center;
+    display: block;
+    background-color: black;
+    color: white;
+    font-family: "montserrat";
+    width: 100%;
+    margin-top: auto;
+    bottom: 0px;
+    z-index: 5;
+    
+
+    p {
+        padding: 10px;
+        margin: 0;
+    }
+
+    img{
+        padding: 10px;
+        margin: 0;
+    }
+
+  
+    @media screen and (max-width: 740px){
+
+    }
+}  
+    

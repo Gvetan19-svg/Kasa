@@ -1,0 +1,42 @@
+.dropanddown {
+    background-color: #FF6060;
+    border-radius: 10px;
+    font-family: "montserrat";
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px;
+    color: white;
+    font-weight: 600;
+    
+
+}
+
+.dropcontent {
+    transition: max-height 0.5s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
+    background-color: #f6f6f6;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    border-radius: 0 0 8px 8px;
+    padding: 0 20px;
+    width: 95%;
+    font-family: "montserrat";
+    size: 14px;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 740px) {
+    .dropanddown{
+        width: 90%;
+        margin: 5px;
+        height: 25px;
+    }
+
+    .dropcontent{
+        width: 83%;
+    }
+    
+}
